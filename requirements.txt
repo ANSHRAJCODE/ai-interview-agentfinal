@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-google-genai
+google-generativeai
+streamlit
+requests
+sqlalchemy
+# passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+argon2-cffi   
+pypdf
+langchain-community
+faiss-cpu # for the vector store
+plotly
+pandas
+psycopg2-binary

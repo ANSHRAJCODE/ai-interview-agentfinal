@@ -1,0 +1,33 @@
+# # .gitignore
+
+# # Environment variables
+# .env
+
+# # Database file
+# interview_history.db
+
+# # Python cache
+# __pycache__/
+# *.pyc
+
+# # IDE and OS files
+# .vscode/
+# .idea/
+# *.DS_Store
+
+# .gitignore
+
+# Environment variables
+.env
+
+# Database file folder
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE and OS files
+.vscode/
+.idea/
+*.DS_Store
